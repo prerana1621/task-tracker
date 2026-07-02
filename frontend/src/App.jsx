@@ -4,7 +4,7 @@ import TaskForm from "./components/TaskForm";
 import TaskList from "./components/TaskList";
 import "./index.css";
 
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://task-tracker-backend-xtjl.onrender.com/api/tasks";
 
 function App() {
   const [tasks, setTasks] = useState([]);
@@ -56,7 +56,7 @@ function App() {
   const filteredTasks = tasks.filter((task) => {
     if (filter === "Completed") return task.completed;
     if (filter === "Pending") return !task.completed;
-    return true; 
+    return true;
   });
 
   return (
